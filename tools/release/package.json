@@ -11,6 +11,6 @@
 	},
 	"dependencies": {
 		"conventional-commits-parser": "^6.0.0",
-		"semver": "^7.7.0"
+		"semver": "^7.8.6"
 	}
 }
